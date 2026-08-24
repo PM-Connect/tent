@@ -7,7 +7,7 @@ require (
 	github.com/a8m/envsubst v1.1.0
 	github.com/go-playground/locales v0.12.1 // indirect
 	github.com/go-playground/universal-translator v0.16.0 // indirect
-	github.com/gorilla/websocket v1.4.1 // indirect
+	github.com/gorilla/websocket v1.5.3 // indirect
 	github.com/hashicorp/nomad/api v0.0.0-20190911185330-15f9fea2c315
 	github.com/leodido/go-urn v1.1.0 // indirect
 	github.com/mitchellh/cli v1.0.0
